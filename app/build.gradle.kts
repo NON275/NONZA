@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.c1natthaphong.productmanagement"
+    namespace = "com.Chanchana.productmanagement"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.c1natthaphong.productmanagement"
+        applicationId = "com.Chanchana.productmanagement"
         minSdk = 26
         targetSdk = 36
         versionCode = 1

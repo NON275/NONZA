@@ -1,4 +1,4 @@
-package com.c1natthaphong.productmanagement
+package com.Chanchana.productmanagement
 
 import android.content.Intent
 import android.os.Bundle

@@ -1,4 +1,4 @@
-package com.c1natthaphong.productmanagement
+package com.Chanchana.productmanagement
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -19,6 +19,6 @@ class ExampleInstrumentedTest {
     fun useAppContext() {
         // Context of the app under test.
         val appContext = InstrumentationRegistry.getInstrumentation().targetContext
-        assertEquals("com.c1natthaphong.productmanagement", appContext.packageName)
+        assertEquals("com.Chanchana.productmanagement", appContext.packageName)
     }
 }
